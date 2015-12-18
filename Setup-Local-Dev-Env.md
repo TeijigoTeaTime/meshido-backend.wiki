@@ -36,7 +36,7 @@ npm run start-dev
 
 * APIサーバはコンソール上で `Ctrl+C` で停止できます
 
-* VMは以下のコマンドで停止します
+* mongodb（が動いているVM）は以下のコマンドで停止します
 
     ```bash
 cd mongobox
