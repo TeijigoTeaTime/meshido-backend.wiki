@@ -32,9 +32,13 @@ npm run start-dev
 
 ----
 
-VMは以下の方法で停止します。
+## 開発環境の停止
 
-```bash
+* APIサーバはコンソール上で `Ctrl+C` で停止できます
+
+* VMは以下のコマンドで停止します
+
+    ```bash
 cd mongobox
 vagrant halt 
-```
+    ```
