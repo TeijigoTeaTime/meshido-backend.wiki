@@ -32,7 +32,7 @@ npm run start-dev
 
 ----
 
-## 開発環境の停止
+## APIサーバとmongodbの停止手順
 
 * APIサーバはコンソール上で `Ctrl+C` で停止できます
 
